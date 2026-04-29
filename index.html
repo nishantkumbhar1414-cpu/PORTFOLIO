@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nishant Kumbhar | AI Engineer</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="cursor" id="cursor"></div>
+
+<header>
+
+<div class="header-text">
+<h1>🚀 Nishant Kumbhar</h1>
+<p class="typing" id="typing"></p>
+
+<div class="socials">
+<a href="https://github.com/nishantkumbhar1414-cpu" target="_blank">💻 GitHub</a>
+<a href="https://www.linkedin.com/in/nishant-kumbhar-3a1140399/" target="_blank">💼 LinkedIn</a>
+</div>
+</div>
+
+<div class="profile-box">
+<img src="images/profile.jpg" alt="Nishant Photo">
+</div>
+
+</header>
+
+<nav>
+<a onclick="goToPage(0)">👨‍💻 About</a>
+<a onclick="goToPage(1)">🎯 Goals</a>
+<a onclick="goToPage(2)">📁 Projects</a>
+<a onclick="goToPage(3)">🎓 Education</a>
+<a onclick="goToPage(4)">📜 Certificates</a>
+<a onclick="goToPage(5)">📞 Contact</a>
+</nav>
+
+<!-- ABOUT -->
+<section class="page">
+<h2>👨‍💻 About Me</h2>
+<div class="card">
+
+<p>
+I am an aspiring <b>AI Engineer</b> passionate about solving real-world problems using <b>Machine Learning, Data Science, and Intelligent Systems</b>.
+I focus on building practical solutions rather than just studying theory.
+</p>
+
+<p><b>🚀 Mindset:</b> Learn → Build → Analyze → Improve → Repeat</p>
+
+<ul>
+<li>⚡ Strong foundation in Python & Machine Learning</li>
+<li>🧠 Excellent problem-solving & logical thinking skills</li>
+<li>📊 Interest in Data Analysis, AI systems & trading strategies</li>
+<li>🔥 Consistent, disciplined & growth-focused learner</li>
+<li>🚀 Goal-oriented with startup & innovation mindset</li>
+</ul>
+
+</div>
+</section>
+
+<!-- GOALS -->
+<section class="page hidden">
+<h2>🎯 Goals</h2>
+<div class="card">
+
+<p><b>📍 Short-Term Goals:</b></p>
+<ul>
+<li>🤖 Build advanced AI/ML projects</li>
+<li>🧠 Master Data Structures & Algorithms</li>
+<li>📊 Improve real-world data analysis skills</li>
+<li>💻 Strengthen backend & system design knowledge</li>
+</ul>
+
+<p><b>🚀 Long-Term Goals:</b></p>
+<ul>
+<li>👨‍💻 Become a skilled AI Engineer</li>
+<li>🏢 Build and launch AI startup</li>
+<li>🌍 Solve impactful real-world problems using AI</li>
+<li>📈 Achieve financial & technical independence</li>
+</ul>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section class="page hidden">
+<h2>📁 Projects</h2>
+<div class="card">
+
+<ul>
+<li>
+💰 <b>AI Currency Detection</b><br>
+Built using Python, OpenCV & CNN<br>
+Achieved ~90% accuracy in classification
+</li>
+
+<li>
+♻ <b>Smart Waste Management System</b><br>
+Concept-based project for efficient garbage tracking
+</li>
+
+<li>
+🌐 <b>Personal Portfolio Website</b><br>
+Responsive UI with animations and modern design
+</li>
+</ul>
+
+<p><b>⚙ Tech Stack:</b> Python, Machine Learning, OpenCV, HTML, CSS, JavaScript</p>
+
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section class="page hidden">
+<h2>🎓 Education</h2>
+<div class="card">
+
+<p><b>B.Tech in Artificial Intelligence & Machine Learning</b></p>
+<p>MIT Academy of Engineering</p>
+
+<ul>
+<li>📘 Core: Machine Learning, Data Structures</li>
+<li>🧠 Problem Solving & Algorithms</li>
+<li>🐍 Python Programming</li>
+<li>📊 Data Visualization & Analytics</li>
+</ul>
+
+<p>📈 Focused on practical implementation + real-world problem solving</p>
+
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+<section class="page hidden">
+<h2>📜 Certificates</h2>
+<div class="card">
+
+<ul class="cert-list" style="list-style:none; padding:0;">
+<li><a href="certificates/cert1.pdf" target="_blank" class="btn">🤖 Machine Learning Certificate</a></li>
+<li><a href="certificates/cert2.pdf" target="_blank" class="btn">🐍 Python Certificate</a></li>
+<li><a href="certificates/cert3.pdf" target="_blank" class="btn">📊 Data Science Certificate</a></li>
+<li><a href="certificates/cert4.pdf" target="_blank" class="btn">📈 Trading Certificate</a></li>
+<li><a href="certificates/cert5.pdf" target="_blank" class="btn">🧠 AI Fundamentals Certificate</a></li>
+</ul>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="page hidden">
+<h2>📞 Contact</h2>
+<div class="card">
+
+<p>📧 <b>Email:</b> nishantkumbhar1414@gmail.com</p>
+<p>📱 <b>Phone:</b> 9970576292</p>
+<p>📍 <b>Location:</b> AT. POST MARAVADE, TAL. MANGALWEDHA, DIST. SOLAPUR</p>
+
+<p>💼 Open to internships, collaborations & AI projects</p>
+
+<a href="mailto:nishantkumbhar1414@gmail.com" class="btn">✉ Send Email</a>
+
+</div>
+</section>
+
+<div style="text-align:center">
+<button onclick="prevPage()">⬅ Prev</button>
+<button onclick="nextPage()">Next ➡</button>
+</div>
+
+<footer>
+<p>© 2026 Nishant 🚀</p>
+</footer>
+
+<script>
+const text="AI Engineer | ML Enthusiast | Future Founder";
+let i=0;
+function typeEffect(){
+ if(i<text.length){
+  document.getElementById("typing").innerHTML+=text[i++];
+  setTimeout(typeEffect,40);
+ }
+}
+typeEffect();
+
+const cursor=document.getElementById('cursor');
+document.addEventListener('mousemove',e=>{
+ cursor.style.top=e.clientY+'px';
+ cursor.style.left=e.clientX+'px';
+});
+
+let pages=document.querySelectorAll('.page');
+let current=0;
+function showPage(i){
+ pages.forEach(p=>p.classList.add('hidden'));
+ pages[i].classList.remove('hidden');
+}
+function nextPage(){current=(current+1)%pages.length;showPage(current);}
+function prevPage(){current=(current-1+pages.length)%pages.length;showPage(current);}
+function goToPage(i){current=i;showPage(current);}
+showPage(current);
+</script>
+
+</body>
+</html>
